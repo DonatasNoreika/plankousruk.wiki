@@ -37,3 +37,7 @@ Preliminarus
 * [WEB vartotojo sąsajos kūrimas (su Flask)](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
 
 12 paskaita
+* [WEB vartotojo sąsajos kūrimas (su Flask), 2 dalis](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-(%C4%AF%C5%BEanga))
+
+13 paskaita
+* TESTAS, kurso pabaigimas
