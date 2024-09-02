@@ -14,10 +14,10 @@ Preliminarus
 * [Boolean, data, laikas, išimtys](https://github.com/DonatasNoreika/python1lygis/wiki/Boolean,-data,-laikas,-i%C5%A1imtys)
 
 5 paskaita
-* [Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos)
+* [Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)
 
 6 paskaita
-* [Darbas su katalogais ir failais](https://github.com/DonatasNoreika/python1lygis/wiki/Darbas-su-katalogais-ir-failais)
+* [Funkcijos](https://github.com/DonatasNoreika/python1lygis/wiki/Funkcijos)
 
 7 paskaita
 * [Objektinis programavimas (I dalis)](https://github.com/DonatasNoreika/python1lygis/wiki/Objektinis-programavimas-(I-dalis),-klas%C4%97s)
